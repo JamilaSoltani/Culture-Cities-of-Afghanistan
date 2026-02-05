@@ -1,0 +1,383 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: white;
+    
+}
+
+/* Header */
+header {
+    background-color: transparent;
+    background-image: url('images/kabul.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: white;
+    padding: 100px 20px;
+    text-align: center;
+}
+
+header .subtitle {
+    font-size: 40px;
+    font-weight: 400;
+    font-family: 'Roboto', Aril, sans-serif;
+}
+
+/* Navigation */
+nav a {
+    color: #F5F5DC;
+    margin: 0 10px;
+    text-decoration: none;
+}
+
+/* Subtitle animation */
+.subtitle {
+    animation: fadeIn 2s ease-in;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0;}
+    to { opacity: 1;}
+}
+
+/* Gallery Grid */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    background: white;
+    padding: 15px;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.3s, background 0.3s;
+
+}
+
+.card:hover {
+    transform: scale(1.05);
+    background: #DAA520;
+}
+
+/* Featured City */
+.featured {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    background: #8B4513;
+    color: white;
+    transition: background 0.4s;
+}
+
+.featured:hover {
+    background: #A0522D;
+}
+
+/* Form */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px;
+
+}
+
+input, textarea {
+    padding: 10px;
+}
+
+input:focus, textarea:focus {
+    border: 2px solid #DAA520;
+}
+
+button {
+    background: #8B4513;
+    color: white;
+    padding: 10px;
+    border: none;
+}
+
+button:hover {
+    background: #DAA520;
+}
+
+
+#gallery h2 {
+    text-align: center;
+    font-family: 'Georgia', serif;
+    font-size: 32px;
+    color: #8B4513;
+    margin-bottom: 30px;
+}
+
+
+#gallery h2,
+#city h2 {
+  text-align: center;
+  font-family: 'Georgia', serif;
+  font-size: 34px;
+  color: #8b4513;
+  letter-spacing: 1px;
+  position: relative;
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+    border-radius: 8px;
+}
+
+/* ---------- City of the Day ---------- */
+#city {
+    background: white;
+    padding: 70px 20px;
+    text-align: center;
+  }
+  
+  #city h2 {
+    font-family: 'Georgia', serif;
+    font-size: 34px;
+    color: #8B4513;
+    margin-bottom: 30px;
+  }
+  
+  /* کارت اصلی */
+  .city-card {
+    max-width: 900px;
+    margin: auto;
+    background: #f9fefe;
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+  }
+  
+ 
+  .city-card h3 {
+    font-size: 28px;
+    color: #222;
+    font-family: 'Georgia', serif;
+    margin-bottom: 10px;
+  }
+  
+ 
+  .city-desc {
+    font-size: 16px;
+    color: #111;
+    margin-bottom: 30px;
+    text-align: start;
+  }
+  
+ 
+  .city-info {
+    display: flex;
+    gap: 20px;
+    margin-bottom: 30px;
+    flex-wrap: wrap;
+  }
+  
+  .info-box {
+    flex: 1 1 250px;
+    background: #f6f6ee;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: left;
+  }
+  
+  .info-box h4 {
+    margin-bottom: 8px;
+    color: #2f4f4f;
+  }
+  
+  
+  .city-images {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+  
+  .city-images img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 14px;
+    transition: transform 0.4s ease;
+  }
+  
+  .city-images img:hover {
+    transform: scale(1.05);
+  }
+
+  #home {
+    max-width: 900px;     
+    margin: 0 auto;        
+    padding: 10px 5px;    
+    font-family: 'Roboto', Arial, sans-serif; 
+    line-height: 1.7;      
+    text-align: left;    
+    color: #333;          
+  }
+  
+  
+  #home p {
+    margin-bottom: 20px;
+    font-size: 17px;
+  }
+   
+  #home h1 {
+    text-align: center;
+    font-family: 'Georgia', serif;
+    font-size: 36px;
+    margin-bottom: 20px;
+    color: #8B4513;
+  }
+
+  #submit {
+    min-height: 50vh;          
+    display: flex;
+    flex-direction: column;
+    justify-content: center;    
+    align-items: center;       
+    background: #ffffff;        
+    padding: 60px 20px;
+  }
+  
+  #submit h2 {
+    font-family: 'Georgia', serif;
+    font-size: 32px;
+    color: #8B4513;
+    margin-bottom: 40px;
+  }
+  
+  
+  .city-form {
+    width: 100%;
+    max-width: 700px;           
+    background: #ffffff;        
+    padding: 50px;              
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+    display: flex;
+    flex-direction: column;
+    gap: 25px;                 
+  }
+  
+  
+  .city-form input,
+  .city-form textarea {
+    font-size: 18px;            
+    padding: 18px 20px;         
+    border-radius: 12px;        
+    border: 1px solid #ccc;
+    outline: none;
+    font-family: Arial, sans-serif;
+  }
+  
+  
+  .city-form input:focus,
+  .city-form textarea:focus {
+    box-shadow: 0 0 0 3px rgba(139,69,19,0.2);
+    border-color: #8B4513;
+  }
+  
+  
+  .city-form button {
+    margin-top: 10px;
+    background: #8B4513;
+    color: #F5F5DC;
+    font-size: 20px;             
+    padding: 18px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+  }
+  
+  .city-form button:hover {
+    background: #5C3317;
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+
+  }#submit {
+  min-height: 50vh;          
+  display: flex;
+  flex-direction: column;
+  justify-content: center;    
+  align-items: center;       
+  background: #ffffff;        
+  padding: 60px 20px;
+}
+
+#submit h2 {
+  font-family: 'Georgia', serif;
+  font-size: 32px;
+  color: #8B4513;
+  margin-bottom: 40px;
+}
+
+
+.city-form {
+  width: 100%;
+  max-width: 700px;           
+  background: #ffffff;        
+  padding: 50px;              
+  border-radius: 20px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.15);
+  display: flex;
+  flex-direction: column;
+  gap: 25px;                  
+}
+
+
+.city-form input,
+.city-form textarea {
+  font-size: 18px;            
+  padding: 18px 20px;         
+  border-radius: 12px;        
+  border: 1px solid #ccc;
+  outline: none;
+  font-family: Arial, sans-serif;
+}
+
+
+.city-form input:focus,
+.city-form textarea:focus {
+  box-shadow: 0 0 0 3px rgba(139,69,19,0.2);
+  border-color: #8B4513;
+}
+
+
+.city-form button {
+  margin-top: 10px;
+  background: #8B4513;
+  color: #F5F5DC;
+  font-size: 20px;             
+  padding: 18px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.city-form button:hover {
+  background: #5C3317;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.footer {
+    background-color: #ffffff;
+    text-align: center;
+    padding: 30px 0;
+    font-size: 14px;
+    color: #444;
+    border-top: 1px solid #eee;
+  }
+  
+  .footer p {
+    margin: 0;
+  }
